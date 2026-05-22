@@ -1,0 +1,78 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern multi-page website with clear navigation and responsive design." />
+  <title>MainCraft Studio | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="MainCraft Studio home">MainCraft Studio</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a class="active" href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Internship Task 2</p>
+          <h1>Build polished multi-page experiences that scale.</h1>
+          <p class="lead">A clean, responsive website with robust form validation and accessible navigation patterns.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="contact.html">Start a Project</a>
+            <a class="btn btn-ghost" href="about.html">Learn About Us</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <h2>What this demo includes</h2>
+          <ul>
+            <li>Responsive multi-page navigation</li>
+            <li>Semantic HTML structure</li>
+            <li>Reusable design tokens</li>
+            <li>Client-side form validation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container cards">
+        <article class="card">
+          <h3>Performance First</h3>
+          <p>Lightweight assets and simple architecture for fast page loads.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible By Default</h3>
+          <p>Keyboard-friendly navigation and meaningful landmarks throughout.</p>
+        </article>
+        <article class="card">
+          <h3>Maintainable</h3>
+          <p>Shared styles and scripts avoid duplication and reduce future rework.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> MainCraft Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  
+</body>
+</html>
